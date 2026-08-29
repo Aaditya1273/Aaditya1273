@@ -100,7 +100,7 @@ And have Active open-source contributor to security toolchains (**Metasploit Fra
         <img src="https://img.shields.io/badge/IDE Extension-FF007A?style=flat-square&logoColor=white"/>
       </p>
       <a href="https://github.com/Aaditya1273/GhostPay"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
-      <a href="https://github.com/Aaditya1273/GhostPay"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
+      <a href="https://x.com/agent_dot_md"><img src="https://img.shields.io/badge/X (Twitter)-181717?style=flat-square&logo=twitter&logoColor=white"/></a>
     </td>
   </tr>
 
@@ -218,7 +218,7 @@ And have Active open-source contributor to security toolchains (**Metasploit Fra
   <tr>
     <td><b>Languages</b></td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=python,c,ts,js,cpp,go&theme=dark&perline=7"/>
+      <img src="https://skillicons.dev/icons?i=python,solidity,ts,js,cpp,go,rust&theme=dark&perline=7"/>
     </td>
   </tr>
   <tr>
