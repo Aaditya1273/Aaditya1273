@@ -9,7 +9,7 @@
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/aadi02364)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-rawat-84970b301)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aadityaofficial1515@gmail.com)
-
+<a href="https://just-aaditya.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=Aaditya1273&style=flat-square&color=blueviolet&label=Profile+Views" alt="Profile Views"/>
@@ -54,14 +54,15 @@ And have Active open-source contributor to security toolchains (**Metasploit Fra
   <!-- ROW 1 -->
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Aaditya1273/Flow-Sentinel">Flow-Sentinel</a></h3>
-      <p>Autonomous, MEV-resistant wealth manager built on Flow. Implements price guards, commit-reveal state locks, and WebAuthn passkey abstraction for seamless automated DeFi execution. Winner in FLow Grant DAO. </p>
+      <h3><a href="https://github.com/Aaditya1273/vigil">VIGIL</a></h3>
+      <p>Security firewall for autonomous AI agents. It intercepts actions, evaluates risks using rules and AI models, and blocks dangerous or expensive behaviors.</p>
       <p>
-        <img src="https://img.shields.io/badge/Cadence-00EF8B?style=flat-square&logoColor=black"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Flow-00EF8B?style=flat-square&logoColor=black"/>
+        <img src="https://img.shields.io/badge/SigNoz-6B21A8?style=flat-square&logoColor=white"/>    
+        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Security-DC322F?style=flat-square&logoColor=white"/>
+        <img src="https://img.shields.io/badge/HydraDB-7C3AED?style=flat-square&logoColor=white"/>
       </p>
-      <a href="https://github.com/Aaditya1273/Flow-Sentinel"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
+      <a href="https://github.com/Aaditya1273/Argus"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/RWA-Exchange/RWA-Exchange-OneChain">RWA-Exchange</a></h3>
@@ -78,17 +79,6 @@ And have Active open-source contributor to security toolchains (**Metasploit Fra
 
   <!-- ROW 2 -->
   <tr>
-        <td width="50%" valign="top">
-      <h3><a href="https://github.com/Aaditya1273/Argus">Argus</a></h3>
-      <p>Web3 security and threat detection engine monitoring smart contract execution logs in real-time to alert on anomalous transactions, reentrancy risks, and exploit patterns.</p>
-      <p>
-        <img src="https://img.shields.io/badge/SigNoz-6B21A8?style=flat-square&logoColor=white"/>    
-        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Security-DC322F?style=flat-square&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Web3 Audit-7C3AED?style=flat-square&logoColor=white"/>
-      </p>
-      <a href="https://github.com/Aaditya1273/Argus"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
-    </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/LSUDOKO/GlassPay">GlassPay</a></h3>
       <p>Scoped, revocable spending cards for AI agents without sharing private keys. Powered by ERC-7710, gasless settlement, Venice AI, and total SigNoz observability.</p>
@@ -99,10 +89,46 @@ And have Active open-source contributor to security toolchains (**Metasploit Fra
         <img src="https://img.shields.io/badge/Web3 Audit-7C3AED?style=flat-square&logoColor=white"/>
       </p>
       <a href="https://github.com/LSUDOKO/GlassPay"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
-    </td>    
+    </td>  
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Aaditya1273/Agent.md">Agent.md</a></h3>
+      <p>Open-source package manager and registry for AI coding-agent engineering standards.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Claude-ED993B?style=flat-square&logoColor=white"/>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Agnet.md-AF4BDE?style=flat-square&logoColor=white"/>
+        <img src="https://img.shields.io/badge/IDE Extension-FF007A?style=flat-square&logoColor=white"/>
+      </p>
+      <a href="https://github.com/Aaditya1273/GhostPay"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
+      <a href="https://github.com/Aaditya1273/GhostPay"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
+    </td>
   </tr>
 
   <!-- ROW 3 (NEW) -->
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Aaditya1273/Flow-Sentinel">Flow-Sentinel</a></h3>
+      <p>Autonomous, MEV-resistant wealth manager built on Flow. Implements price guards, commit-reveal state locks, and WebAuthn passkey abstraction for seamless automated DeFi execution. Winner in FLow Grant DAO. </p>
+      <p>
+        <img src="https://img.shields.io/badge/Cadence-00EF8B?style=flat-square&logoColor=black"/>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Flow-00EF8B?style=flat-square&logoColor=black"/>
+      </p>
+      <a href="https://github.com/Aaditya1273/Flow-Sentinel"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Aaditya1273/GhostPay">GhostPay</a></h3>
+      <p>Privacy-preserving payment rail providing stealth addresses and gasless transfers for frictionless Web3 transactions without exposing user wallet history.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Move%20%7C%20Sui-6B21A8?style=flat-square&logoColor=white"/>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Privacy-000000?style=flat-square&logoColor=white"/>
+      </p>
+      <a href="https://github.com/Aaditya1273/GhostPay"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
+    </td>
+  </tr>
+
+  <!-- ROW 4 (NEW) -->
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Aaditya1273/One-SIP">One-SIP</a></h3>
@@ -114,7 +140,7 @@ And have Active open-source contributor to security toolchains (**Metasploit Fra
       </p>
       <a href="https://github.com/Aaditya1273/One-SIP"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
     </td>
-    <td width="50%" valign="top">
+      <td width="50%" valign="top">
       <h3><a href="https://github.com/Aaditya1273/GlobalRoute-Navigator">GlobalRoute Navigator</a></h3>
       <p>AI-driven global shipping & logistics engine optimizing multi-modal routes across air, sea, and land—minimizing cost, time, and CO₂ emissions using real-time heuristic algorithms.</p>
       <p>
@@ -124,31 +150,7 @@ And have Active open-source contributor to security toolchains (**Metasploit Fra
       </p>
       <a href="https://github.com/Aaditya1273/GlobalRoute-Navigator"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
     </td>
-  </tr>
 
-  <!-- ROW 4 (NEW) -->
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Aaditya1273/GhostPay">GhostPay</a></h3>
-      <p>Privacy-preserving payment rail providing stealth addresses and gasless transfers for frictionless Web3 transactions without exposing user wallet history.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Move%20%7C%20Sui-6B21A8?style=flat-square&logoColor=white"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Privacy-000000?style=flat-square&logoColor=white"/>
-      </p>
-      <a href="https://github.com/Aaditya1273/GhostPay"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Aaditya1273/Agent.md">Agent.md</a></h3>
-      <p>The Open Registry for AI Engineering Presets with Configure any AI coding model with production-ready engineering standards in seconds.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Claude-ED993B?style=flat-square&logoColor=white"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Agnet.md-AF4BDE?style=flat-square&logoColor=white"/>
-        <img src="https://img.shields.io/badge/IDE Extension-FF007A?style=flat-square&logoColor=white"/>
-      </p>
-      <a href="https://github.com/Aaditya1273/GhostPay"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
-    </td>
   </tr>
   <!-- ROW 5 (NEW) -->
   <tr>
