@@ -282,11 +282,17 @@ And have Active open-source contributor to security toolchains (**Metasploit Fra
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Aaditya1273&theme=dark&hide_border=true&border_radius=6&date_format=M%20j%5B%2C%20Y%5D&fire=DD2727" height="180"/>
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Aaditya1273&theme=dark" alt="GitHub Streak" /></a>
 
 </div>
 
-<br/>
+<br/><br/>
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aaditya1273&theme=github_dark" height="190" alt="Stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Aaditya1273&theme=github_dark&utcOffset=5.5" height="190" alt="Productive time"/>
+
+<br/><br/>
 
 <div align="center">
 
@@ -308,8 +314,7 @@ And have Active open-source contributor to security toolchains (**Metasploit Fra
 
   <p><br></p>
 <div align="center">
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aaditya1273&radius=16&theme=nightowl&area=true&order=5&hide_title=false" height="300" alt="activity-graph graph"  />
+  <img src="https://ghchart.rshah.org/6f42c1/Aaditya1273" width="90%" alt="Contribution chart"/>
 </div>
 
 </div>
@@ -320,6 +325,8 @@ And have Active open-source contributor to security toolchains (**Metasploit Fra
   <p style="color:#00FFEF;"><b>Visitor Count</b></p>
   <img src="https://count.getloli.com/@:Aaditya1273?theme=cyberpunk" />
 </div>
+
+
 
 <div align="center">
 
