@@ -196,11 +196,13 @@ And have Active open-source contributor to security toolchains (**Metasploit Fra
 | Repository / Project | PR / Issue | Description | Status |
 |:---|:---:|---|:---:|
 | **django-cms / django-cms** | **[#8412](https://github.com/django-cms/django-cms/pull/8412)** | Co-authored core fix/feature for `django-cms` ecosystem (earned *Pair Extraordinaire*) | **Merged** 🟢 |
+| **rapid7 / metasploit-framework** | **[#22135](https://github.com/rapid7/metasploit-framework/pull/22135)** | Fixed `Rex::Proto::DNS::UpstreamRule` silently accepting invalid wildcards by adding the missing `raise` (release-notes fix) | **Merged** 🟢 |
+| **rapid7 / metasploit-framework** | **[#22130](https://github.com/rapid7/metasploit-framework/pull/22130)** | Fixed case-sensitive de-duplication of auto-loaded Meterpreter extensions; kept `AutoSystemInfo` collection working for case-variant `stdapi` | **Merged** 🟢 |
+| **rapid7 / metasploit-framework** | **[#21986](https://github.com/rapid7/metasploit-framework/pull/21986)** | De-duplicated `OptArray` datastore values case-insensitively against the accepted enum set | **Merged** 🟢 |
 | **rapid7 / metasploit-framework** | **[#21024](https://github.com/rapid7/metasploit-framework/pull/21024)** | Fixed `msfrpcd` JSON-RPC SSL certificate check logic when SSL is disabled | **Merged** 🟢 |
 | **rapid7 / metasploit-framework** | **[#20999](https://github.com/rapid7/metasploit-framework/pull/20999)** | Removed obsolete legacy `windows/local/persistence` module in favor of registry persistence | **Merged** 🟢 |
 | **rapid7 / metasploit-framework** | **[#20618](https://github.com/rapid7/metasploit-framework/pull/20618)** | Fixed `unsupported token: 169` error during MS SQL Server 2022 stored procedure execution | **Merged** 🟢 |
 | **rapid7 / metasploit-framework** | **[#20617](https://github.com/rapid7/metasploit-framework/pull/20617)** | Added `OptArray` datastore option type for handling discrete array values in module options | **Merged** 🟢 |
-| **Kerberos ASN.1 Validation** | **Bug Report** | Identified and reported critical bounds exception during ASN.1 element parsing | *Reported* 🛡️ |
 
 </details>
 
