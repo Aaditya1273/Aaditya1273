@@ -210,7 +210,9 @@ And have Active open-source contributor to security toolchains (**Metasploit Fra
 | [#20618](https://github.com/rapid7/metasploit-framework/pull/20618) | Protocol Parsing | Fixed the `unsupported token: 169` error during MS SQL Server 2022 stored-procedure execution (TDS) |
 | [#20617](https://github.com/rapid7/metasploit-framework/pull/20617) | Options API | Added the `OptArray` datastore option type for discrete array values in module options |
 
-Also contributed **[django-cms/django-cms #8412](https://github.com/django-cms/django-cms/pull/8412)** (earned *Pair Extraordinaire*).
+·Shipped in release notes (rn-fix): **[release-note fixes ](https://github.com/rapid7/metasploit-framework/pulls?q=is%3Apr+author%3AAaditya1273+label%3Arn-fix)** ( Metasploit Framework).
+<br/>
+·Also contributed **[django-cms/django-cms #8412](https://github.com/django-cms/django-cms/pull/8412)** (earned *Pair Extraordinaire*).
 
 </details>
 
