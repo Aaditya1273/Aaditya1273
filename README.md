@@ -195,6 +195,7 @@ And have Active open-source contributor to security toolchains (**Metasploit Fra
 
 | PR | Area | Contribution |
 |:---|:---|:---|
+| [#22220](https://github.com/rapid7/metasploit-framework/pull/22220) | TLS Security | Made the `wget` fetch payload honor `FETCH_CHECK_CERT` (normal + `FETCH_PIPE` paths) instead of hardcoding `--no-check-certificate` |
 | [#22217](https://github.com/rapid7/metasploit-framework/pull/22217) | Protocol Decoding | Fixed the Steam A2S_INFO decoder mapping environment byte `'m'` to `nil` instead of `'Mac'` (empty `when` branch) |
 | [#22216](https://github.com/rapid7/metasploit-framework/pull/22216) | Error Handling | Raised `InvalidFrameError` in `Rex::Proto::Amqp#recv_frame` instead of building it and falling through on a frame-size mismatch |
 | [#22188](https://github.com/rapid7/metasploit-framework/pull/22188) | DNS Resolver | Normalized the trailing dot in `StaticHostnames#get`/`#delete` to match `#add`, so FQDN entries stay reachable |
