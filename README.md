@@ -193,16 +193,23 @@ And have Active open-source contributor to security toolchains (**Metasploit Fra
 
 <br/>
 
-| Repository / Project | PR / Issue | Description | Status |
-|:---|:---:|---|:---:|
-| **django-cms / django-cms** | **[#8412](https://github.com/django-cms/django-cms/pull/8412)** | Co-authored core fix/feature for `django-cms` ecosystem (earned *Pair Extraordinaire*) | **Merged** 🟢 |
-| **rapid7 / metasploit-framework** | **[#22135](https://github.com/rapid7/metasploit-framework/pull/22135)** | Fixed `Rex::Proto::DNS::UpstreamRule` silently accepting invalid wildcards by adding the missing `raise` (release-notes fix) | **Merged** 🟢 |
-| **rapid7 / metasploit-framework** | **[#22130](https://github.com/rapid7/metasploit-framework/pull/22130)** | Fixed case-sensitive de-duplication of auto-loaded Meterpreter extensions; kept `AutoSystemInfo` collection working for case-variant `stdapi` | **Merged** 🟢 |
-| **rapid7 / metasploit-framework** | **[#21986](https://github.com/rapid7/metasploit-framework/pull/21986)** | De-duplicated `OptArray` datastore values case-insensitively against the accepted enum set | **Merged** 🟢 |
-| **rapid7 / metasploit-framework** | **[#21024](https://github.com/rapid7/metasploit-framework/pull/21024)** | Fixed `msfrpcd` JSON-RPC SSL certificate check logic when SSL is disabled | **Merged** 🟢 |
-| **rapid7 / metasploit-framework** | **[#20999](https://github.com/rapid7/metasploit-framework/pull/20999)** | Removed obsolete legacy `windows/local/persistence` module in favor of registry persistence | **Merged** 🟢 |
-| **rapid7 / metasploit-framework** | **[#20618](https://github.com/rapid7/metasploit-framework/pull/20618)** | Fixed `unsupported token: 169` error during MS SQL Server 2022 stored procedure execution | **Merged** 🟢 |
-| **rapid7 / metasploit-framework** | **[#20617](https://github.com/rapid7/metasploit-framework/pull/20617)** | Added `OptArray` datastore option type for handling discrete array values in module options | **Merged** 🟢 |
+| PR | Area | Contribution |
+|:---|:---|:---|
+| [#22217](https://github.com/rapid7/metasploit-framework/pull/22217) | Protocol Decoding | Fixed the Steam A2S_INFO decoder mapping environment byte `'m'` to `nil` instead of `'Mac'` (empty `when` branch) |
+| [#22216](https://github.com/rapid7/metasploit-framework/pull/22216) | Error Handling | Raised `InvalidFrameError` in `Rex::Proto::Amqp#recv_frame` instead of building it and falling through on a frame-size mismatch |
+| [#22188](https://github.com/rapid7/metasploit-framework/pull/22188) | DNS Resolver | Normalized the trailing dot in `StaticHostnames#get`/`#delete` to match `#add`, so FQDN entries stay reachable |
+| [#22187](https://github.com/rapid7/metasploit-framework/pull/22187) | Input Validation | Relaxed `UpstreamRule.valid_wildcard?` to accept case-insensitive and single-label DNS wildcards, consistent with the matcher |
+| [#22136](https://github.com/rapid7/metasploit-framework/pull/22136) | TLS Security | Made the `curl` fetch payload honor `FETCH_CHECK_CERT` (normal + `FETCH_PIPE` paths) instead of hardcoding insecure `-k` |
+| [#22135](https://github.com/rapid7/metasploit-framework/pull/22135) | Error Handling | Added the missing `raise` so `UpstreamRule` rejects invalid DNS wildcards instead of silently accepting them |
+| [#22130](https://github.com/rapid7/metasploit-framework/pull/22130) | Session Setup | Made auto-loaded Meterpreter extension de-dup case-insensitive, keeping `AutoSystemInfo` working for case-variant `Stdapi` |
+| [#21986](https://github.com/rapid7/metasploit-framework/pull/21986) | Options API | De-duplicated `OptArray` datastore values case-insensitively against the accepted enum set |
+| [#21985](https://github.com/rapid7/metasploit-framework/pull/21985) | TLS Security | Wired `FETCH_CHECK_CERT` into the `certutil` HTTPS fetch payload with built-in-handler certificate validation |
+| [#21024](https://github.com/rapid7/metasploit-framework/pull/21024) | TLS Security | Fixed `msfrpcd` JSON-RPC SSL certificate-check logic when SSL is disabled |
+| [#20999](https://github.com/rapid7/metasploit-framework/pull/20999) | Maintenance | Removed the obsolete `windows/local/persistence` module in favor of registry persistence |
+| [#20618](https://github.com/rapid7/metasploit-framework/pull/20618) | Protocol Parsing | Fixed the `unsupported token: 169` error during MS SQL Server 2022 stored-procedure execution (TDS) |
+| [#20617](https://github.com/rapid7/metasploit-framework/pull/20617) | Options API | Added the `OptArray` datastore option type for discrete array values in module options |
+
+Also contributed **[django-cms/django-cms #8412](https://github.com/django-cms/django-cms/pull/8412)** (earned *Pair Extraordinaire*).
 
 </details>
 
